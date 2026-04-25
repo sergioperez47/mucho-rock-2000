@@ -1,0 +1,92 @@
+:root {
+    --primary-red: #E63946;
+    --dark-black: #121212;
+    --accent-gray: #2A2A2A;
+    --pure-white: #FFFFFF;
+}
+
+body {
+    background-color: var(--dark-black);
+    color: var(--pure-white);
+    font-family: 'Open Sans', sans-serif;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Navbar Estilo Rockero */
+.navbar {
+    background-color: rgba(0,0,0,0.95) !important;
+}
+
+.text-primary-custom { color: var(--primary-red) !important; }
+
+/* Hero: Imagen de fondo de concierto potente */
+.hero-section {
+    height: 65vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('https://images.unsplash.com/photo-1459749411177-042180ce673c?auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+    border-bottom: 8px solid var(--primary-red);
+}
+
+/* Botones con brillo neón */
+.btn-primary-custom {
+    background-color: var(--primary-red);
+    color: white;
+    border: none;
+    border-radius: 0;
+    transition: 0.3s;
+}
+
+.btn-primary-custom:hover {
+    background-color: #ff4d5a;
+    box-shadow: 0 0 20px var(--primary-red);
+    color: white;
+}
+
+/* Cards de Artistas */
+.card {
+    border-radius: 0;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(230, 57, 70, 0.3);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Acordeón */
+.accordion-button:not(.collapsed) {
+    background-color: var(--primary-red);
+    color: white;
+}
+
+/* Animación Vinilo */
+.vinyl-record {
+    font-size: 4rem;
+    animation: spin 5s linear infinite;
+    display: inline-block;
+}
+
+@keyframes spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* Responsividad */
+@media (max-width: 991px) {
+    .sticky-top {
+        position: relative !important;
+        top: 0 !important;
+    }
+}
